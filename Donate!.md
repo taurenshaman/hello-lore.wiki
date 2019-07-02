@@ -1,3 +1,5 @@
+After donation please submit a issue with label "donate". Thank you very much!
+
 ### PayPal
 https://www.paypal.me/taurenshaman
 
