@@ -1,9 +1,13 @@
 After donation please submit a issue with label "donate". Thank you very much!
 
-### PayPal
-https://www.paypal.me/taurenshaman
-
 ### Alipay
 taurenshaman@outlook.com
+
+### BuyMeACoffee
+https://www.buymeacoffee.com/taurenshaman  
+[![Buy Me A Coffee](https://bmc-cdn.nyc3.digitaloceanspaces.com/BMC-button-images/custom_images/orange_img.png)](https://www.buymeacoffee.com/taurenshaman)
+
+### PayPal
+https://www.paypal.me/taurenshaman
 
 Full name: 李晓喆
