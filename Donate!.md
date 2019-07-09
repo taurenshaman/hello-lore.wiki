@@ -1,7 +1,8 @@
 After donation please submit a issue with label "donate". Thank you very much!
 
 ### Alipay
-taurenshaman@outlook.com
+taurenshaman@outlook.com  
+Full name: 李晓喆
 
 ### BuyMeACoffee
 https://www.buymeacoffee.com/taurenshaman  
@@ -9,5 +10,3 @@ https://www.buymeacoffee.com/taurenshaman
 
 ### PayPal
 https://www.paypal.me/taurenshaman
-
-Full name: 李晓喆
